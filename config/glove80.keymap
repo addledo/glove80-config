@@ -466,7 +466,7 @@
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_N7))  &kp LC(LA(KP_N8))  &kp LC(LA(KP_N9))  &trans  &trans
-  &trans  &kp LALT  &kp LCTRL  &kp LSHFT  &trans  &kp LGUI  &kp RGUI  &kp LC(LA(KP_N4))  &kp LC(LA(KP_N5))  &kp LC(LA(KP_N6))  &kp RALT  &trans
+  &trans  &kp LALT  &kp LCTRL  &kp LSHFT  &trans  &kp LGUI  &hmr RGUI LC(LA(LEFT))  &kp LC(LA(KP_N4))  &kp LC(LA(KP_N5))  &kp LC(LA(KP_N6))  &hmr RALT LC(LA(RIGHT))  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_N0))  &kp LC(LA(KP_N1))  &kp LC(LA(KP_N2))  &kp LC(LA(KP_N3))  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_MINUS))  &trans  &trans  &trans  &trans  &trans
             >;
