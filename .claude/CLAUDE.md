@@ -2,6 +2,10 @@
 
 Before saving anything to memory, prompt the user and get confirmation. Do not save without asking first. New project learnings should be added to this file, not to external memory files.
 
+# Instructions during planning
+
+While a plan is being discussed and has not been approved, any instruction the user gives (e.g. "make X match Y", "I want Z here") is an amendment to the plan, not permission to execute. Update the plan and present it; do not edit files. Only start executing on explicit approval such as "go". If it is unclear whether an instruction is an amendment or a request to act now, ask.
+
 # ZMK DTS case-folding
 
 ZMK's DTS compiler lowercases node names when generating C identifiers. `vim_O` and `vim_o` both become `vim_o` in the output, causing a redefinition error.
@@ -24,24 +28,24 @@ Row 1 is the most commonly missed — it needs 10 keys, not 5.
 
 # ZMK layer numbering and priority
 
-ZMK checks layers from highest number to lowest. Base layers (QWERT, GALLIUM, MAC_QWERT) must have lower numbers than all overlay layers (SYM, NUM, NAV, FUNC, Magic, EDIT, MAC_EDIT), otherwise the base layer's explicit bindings shadow the overlay layer and make its keys unreachable.
+ZMK checks layers from highest number to lowest. Base layers (MAC_QWERT) must have lower numbers than all overlay layers, otherwise the base layer's explicit bindings shadow the overlay layer and make its keys unreachable.
 
-Current order: QWERT=0, GALLIUM=1, MAC_QWERT=2, SYM=3, NUM=4, NAV=5, FUNC=6, Magic=7, EDIT=8, MAC_SYM=9, MAC_NAV=10.
+Current order: MAC_QWERT=0, MAC_SYM=1, NUM=2, MAC_NAV=3, Magic=4, WIN=5, MOUSE=6, MOUSE_L=7.
 
-Any new base layer must be inserted before SYM (currently 3). Any new overlay layer can be appended at the end. The layer order in the keymap block must match the `#define` values.
+Any new base layer must be inserted before MAC_SYM (currently 1). Any new overlay layer can be appended at the end. The layer order in the keymap block must match the `#define` values.
+
+# Layout lineage
+
+The layout mirrors the Ferris Sweep config (`~/dev/ferris-sweep-config`) and the MacBook kanata config (`~/.dotfiles/kanata/kanata.kbd`). Shared keys (alphas, home-row mods, SYM layer, the 4 Ferris thumb keys) should match the Ferris; hold-tap timing matches the Ferris `&ht` (balanced, 210ms tapping/quick-tap, no positional hold triggers; `&lt` 220ms). Layer triggers follow kanata: E/I → NUM, F/J → NAV, V → WIN (AeroSpace Ctrl-Alt-keypad), R → MOUSE (ijkl), U → MOUSE_L (esdf).
+
+Mouse keys use upstream ZMK pointing (`CONFIG_ZMK_POINTING=y`, `dt-bindings/zmk/pointing.h`, `&mmv`/`&mkp`), which the moergo-sc/zmk fork supports.
 
 # Keymap comment tables
 
 The ASCII table comments above each layer's bindings are generated automatically. Never edit them manually.
 
-# Mac vs non-Mac vim layer split
+# Mac-only vim nav
 
-`Home`/`End` keycodes work correctly in VS Code, terminals, and most IDEs. In macOS native text views (Safari, Mail, Notes, TextEdit), they scroll the document instead of moving the cursor.
+The config is Mac-only; the non-Mac layers (QWERTY, Gallium, SYM, NAV, FUNC, EDIT) were removed. Vim macros live in `vim_macros.dtsi` and are used by `MAC_NAV` (hold F/J).
 
-Two parallel vim layers exist:
-- `EDIT` (layer 7) — uses `Home`/`End`, triggered from QWERTY/Gallium via `lt EDIT R` and `lt EDIT U`
-- `MAC_EDIT` (layer 9) — uses `LG(LEFT)`/`LG(RIGHT)`, triggered from `MAC_QWERT` (layer 8)
-
-`MAC_QWERT` is otherwise identical to QWERTY and is toggled from the Magic layer.
-
-Any new vim macro that moves to line start/end needs a parallel mac variant using `LG(LEFT)`/`LG(RIGHT)`.
+`Home`/`End` scroll the document instead of moving the cursor in macOS native text views (Safari, Mail, Notes, TextEdit), so vim macros that move to line start/end must use `LG(LEFT)`/`LG(RIGHT)`, not `Home`/`End`.
