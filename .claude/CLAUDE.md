@@ -2,10 +2,6 @@
 
 Before saving anything to memory, prompt the user and get confirmation. Do not save without asking first. New project learnings should be added to this file, not to external memory files.
 
-# Instructions during planning
-
-While a plan is being discussed and has not been approved, any instruction the user gives (e.g. "make X match Y", "I want Z here") is an amendment to the plan, not permission to execute. Update the plan and present it; do not edit files. Only start executing on explicit approval such as "go". If it is unclear whether an instruction is an amendment or a request to act now, ask.
-
 # ZMK DTS case-folding
 
 ZMK's DTS compiler lowercases node names when generating C identifiers. `vim_O` and `vim_o` both become `vim_o` in the output, causing a redefinition error.
