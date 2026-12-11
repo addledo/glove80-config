@@ -269,8 +269,15 @@
 #define POS_RH_C6R6 79
 
 &lt {
-    quick-tap-ms = <200>;
     flavor = "balanced";
+    tapping-term-ms = <220>;
+    quick-tap-ms = <210>;
+};
+
+&mt {
+    flavor = "balanced";
+    tapping-term-ms = <210>;
+    quick-tap-ms = <210>;
 };
 
 /* Custom Defined Behaviors */
@@ -296,24 +303,20 @@
         hmr: hmr {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            tapping-term-ms = <280>;
+            tapping-term-ms = <210>;
             bindings = <&kp>, <&kp>;
             flavor = "balanced";
-            quick-tap-ms = <200>;
-            hold-trigger-key-positions = <POS_LH_C6R1 POS_LH_C5R2 POS_LH_C5R1 POS_LH_C4R2 POS_LH_C4R1 POS_LH_C4R3 POS_LH_C4R4 POS_LH_C4R6 POS_LH_C5R6 POS_LH_C5R5 POS_LH_C6R5 POS_LH_C6R6 POS_LH_C6R4 POS_LH_C5R4 POS_LH_C6R2 POS_LH_C5R3 POS_LH_C6R3 POS_LH_C4R5 POS_LH_C2R6 POS_LH_C2R5 POS_LH_C1R5 POS_LH_C2R4 POS_LH_C1R4 POS_LH_C3R4 POS_LH_C3R1 POS_LH_C2R1 POS_LH_C2R3 POS_LH_C1R3 POS_LH_C1R2 POS_LH_C2R2 POS_LH_C3R2 POS_LH_C3R3 POS_LH_C3R5 POS_LH_C3R6 POS_LH_T4 POS_LH_T6 POS_LH_T1 POS_LH_T5 POS_LH_T2 POS_LH_T3 POS_RH_T3 POS_RH_T1 POS_RH_T5 POS_RH_T2 POS_RH_T6 POS_RH_T4>;
-            hold-trigger-on-release;
+            quick-tap-ms = <210>;
         };
 
         // Left-hand HRMs
         hml: hml {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            tapping-term-ms = <280>;
+            tapping-term-ms = <210>;
             bindings = <&kp>, <&kp>;
             flavor = "balanced";
-            quick-tap-ms = <200>;
-            hold-trigger-key-positions = <POS_RH_C1R2 POS_RH_C1R3 POS_RH_C1R4 POS_RH_C2R6 POS_RH_C1R5 POS_RH_C2R5 POS_RH_C2R1 POS_RH_C2R2 POS_RH_C2R3 POS_RH_C2R4 POS_RH_C3R4 POS_RH_C3R3 POS_RH_C3R2 POS_RH_C3R1 POS_RH_C4R1 POS_RH_C4R2 POS_RH_C4R3 POS_RH_C4R4 POS_RH_C4R5 POS_RH_C4R6 POS_RH_C3R6 POS_RH_C3R5 POS_RH_C5R6 POS_RH_C6R6 POS_RH_C6R5 POS_RH_C5R5 POS_RH_C5R4 POS_RH_C6R4 POS_RH_C6R3 POS_RH_C5R3 POS_RH_C5R2 POS_RH_C6R2 POS_RH_C6R1 POS_RH_C5R1 POS_RH_T3 POS_RH_T6 POS_RH_T5 POS_RH_T4 POS_RH_T1 POS_RH_T2 POS_LH_T3 POS_LH_T2 POS_LH_T6 POS_LH_T5 POS_LH_T4 POS_LH_T1>;
-            hold-trigger-on-release;
+            quick-tap-ms = <210>;
         };
     };
 };
@@ -577,9 +580,9 @@
 //    └──────┴─────────────┴─────────────┴─────────────┴──────┘                 └─────┴──────┴─────┘   └─────┴─────┴─────┘                 └─────┴─────────────┴─────────────┴─────────────┴─────┘
   &kp C_BRI_DN   &kp C_BRI_UP      &kp C_PREV         &kp C_NEXT         &kp C_PP                                                                                                                   &none       &none             &none             &none           &none
   &none          &none             &none              &none              &none         &none                                                                                      &none             &none       &none             &none             &none           &none
-  &none          &kp NUHS          &kp EXCLAMATION    &kp GRAVE          &kp PERCENT   &kp QMARK                                                                                  &kp AMPS          &kp PLUS    &kp LBRC          &kp RBRC          &kp DQT         &none
+  &none          &kp HASH          &kp EXCLAMATION    &kp GRAVE          &kp PERCENT   &kp QMARK                                                                                  &kp AMPS          &kp PLUS    &kp LBRC          &kp RBRC          &kp DQT         &none
   &none          &hml LALT CARET   &hml LCTRL EQUAL   &hml LSHFT UNDER   &kp DOLLAR    &hml LGUI STAR                                                                             &hmr RGUI TILDE   &kp MINUS   &hmr RSHFT LPAR   &hmr RCTRL RPAR   &hmr RALT SQT   &none
-  &none          &kp LT            &kp PIPE           &kp MINUS          &kp GT        &none                &none      &kp NUBS   &none       &none   &none       &none           &kp AT            &kp SEMI    &kp LBKT          &kp RBKT          &kp NUHS        &none
+  &none          &kp LT            &kp PIPE           &kp MINUS          &kp GT        &kp LA(N3)           &none      &kp NUBS   &none       &none   &none       &none           &kp AT            &kp SPACE   &kp LBKT          &kp RBKT          &kp SEMI        &none
   &none          &none             &none              &none              &none                              &kp FSLH   &kp BSLH   &none       &none   &kp SPACE   &kp COLON                         &none       &none             &none             &none           &none
             >;
         };
