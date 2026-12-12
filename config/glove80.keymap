@@ -463,34 +463,34 @@
 
         layer_Win {
             bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(LS(LEFT)))  &kp LC(LA(KP_N7))  &kp LC(LA(KP_N8))  &kp LC(LA(KP_N9))  &kp LC(LA(LS(RIGHT)))  &trans
-  &trans  &kp LALT  &kp LCTRL  &kp LSHFT  &trans  &kp LGUI  &hmr RGUI LC(LA(LEFT))  &kp LC(LA(KP_N4))  &kp LC(LA(KP_N5))  &kp LC(LA(KP_N6))  &hmr RALT LC(LA(RIGHT))  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_N0))  &kp LC(LA(KP_N1))  &kp LC(LA(KP_N2))  &kp LC(LA(KP_N3))  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_MINUS))  &trans  &trans  &trans  &trans  &trans
+  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &kp LC(LA(LS(LEFT)))  &kp LC(LA(KP_N7))  &kp LC(LA(KP_N8))  &kp LC(LA(KP_N9))  &kp LC(LA(LS(RIGHT)))  &none
+  &none  &kp LALT  &kp LCTRL  &kp LSHFT  &none  &kp LGUI  &hmr RGUI LC(LA(LEFT))  &kp LC(LA(KP_N4))  &kp LC(LA(KP_N5))  &kp LC(LA(KP_N6))  &hmr RALT LC(LA(RIGHT))  &none
+  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_N0))  &kp LC(LA(KP_N1))  &kp LC(LA(KP_N2))  &kp LC(LA(KP_N3))  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &trans  &none  &kp LC(LA(KP_MINUS))  &none  &none  &none  &none  &none
             >;
         };
 
         layer_Mouse {
             bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mmv MOVE_UP  &trans  &trans  &trans
-  &trans  &kp LALT  &kp LCTRL  &kp LSHFT  &trans  &kp LGUI  &trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &trans  &trans  &trans  &trans  &trans
+  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &mmv MOVE_UP  &none  &none  &none
+  &none  &kp LALT  &kp LCTRL  &kp LSHFT  &none  &kp LGUI  &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none  &none
+  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &trans  &none  &mkp LCLK  &none  &none  &none  &none  &none
             >;
         };
 
         layer_Mouse_L {
             bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &mmv MOVE_UP  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &trans  &kp RGUI  &trans  &kp RSHFT  &kp RCTRL  &kp RALT  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &trans  &trans  &trans  &trans  &trans
+  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &mmv MOVE_UP  &none  &none  &none  &none  &none  &none  &none  &none
+  &none  &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none  &kp RGUI  &none  &kp RSHFT  &kp RCTRL  &kp RALT  &none
+  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &none  &none  &none  &none
+  &none  &none  &none  &none  &none  &none  &none  &none  &trans  &none  &mkp LCLK  &none  &none  &none  &none  &none
             >;
         };
     };

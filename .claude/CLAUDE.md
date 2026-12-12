@@ -36,6 +36,10 @@ The layout mirrors the Ferris Sweep config (`~/dev/ferris-sweep-config`) and the
 
 Mouse keys use upstream ZMK pointing (`CONFIG_ZMK_POINTING=y`, `dt-bindings/zmk/pointing.h`, `&mmv`/`&mkp`), which the moergo-sc/zmk fork supports.
 
+# Unused keys on overlay layers
+
+Unused keys on overlay layers use `&none`, not `&trans`, to avoid layer confusion (e.g. letters typing while a layer is held). Before choosing, consider whether the key is actually used on that layer: keep `&trans` for keys that should still work there, such as the thumb modifiers (lsft/lctl/lgui/rgui/rctl/rsft and ralt) on WIN (shift = move) and the mouse layers (cmd/shift-click).
+
 # Keymap comment tables
 
 The ASCII table comments above each layer's bindings are generated automatically. Never edit them manually.
