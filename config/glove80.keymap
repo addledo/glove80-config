@@ -1,3 +1,4 @@
+// qmk: glove
 #include <behaviors.dtsi>
 /* Include all behavior includes needed */
 #include <dt-bindings/zmk/outputs.h>
@@ -343,24 +344,24 @@
 
         layer_Mac_Qwerty {
             bindings = <
-//    ┌────────────────────────┬─────────────┬─────────────┬─────────────┬──────────────┐                                                                                                                  ┌──────────────┬─────────────┬─────────────┬─────────────┬────────────┐
-//    │           f1           │     f2      │     f3      │     f4      │      f5      │                                                                                                                  │      f6      │     f7      │     f8      │     f9      │    f10     │
-//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┐                                                                                      ┌─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼────────────┤
-//    │           =            │      1      │      2      │      3      │      4       │      5      │                                                                                      │      6      │      7       │      8      │      9      │      0      │ to GALLIUM │
-//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┤                                                                                      ├─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼────────────┤
-//    │         capsw          │      Q      │      W      │  lt NUM E   │  lt EDIT R   │      T      │                                                                                      │      Y      │  lt EDIT U   │  lt NUM I   │      O      │      P      │     \      │
-//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┤                                                                                      ├─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼────────────┤
-//    │          tab           │ &hml lalt A │ &hml lctl S │ &hml lsft D │ lt MAC_NAV F │ &hml lgui G │                                                                                      │ &hmr rgui H │ lt MAC_NAV J │ &hmr rsft K │ &hmr rctl L │ &hmr ralt ; │     '      │
-//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┤   ┌─────────────────┬────────────┬──────┐   ┌──────┬────────────┬────────────────┐   ├─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼────────────┤
-//    │          del           │      Z      │      X      │      C      │  lt FUNC V   │      B      │   │      lsft       │    lctl    │ lgui │   │ rgui │    rctl    │      rsft      │   │      N      │      M       │      ,      │      .      │     tab     │            │
-//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┘   ├─────────────────┼────────────┼──────┤   ├──────┼────────────┼────────────────┤   └─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼────────────┤
-//    │ &magic laltYER_Magic 0 │             │             │             │              │                 │ lt MAC_SYM bspc │ lt NUM esc │ del  │   │ ralt │ lt NUM ent │ lt MAC_SYM spc │                 │     left     │    down     │     up      │    rght     │    pscr    │
-//    └────────────────────────┴─────────────┴─────────────┴─────────────┴──────────────┘                 └─────────────────┴────────────┴──────┘   └──────┴────────────┴────────────────┘                 └──────────────┴─────────────┴─────────────┴─────────────┴────────────┘
-  &kp F1                 &kp F2        &kp F3         &kp F4         &kp F5                                                                                                                                           &kp F6          &kp F7         &kp F8         &kp F9           &kp F10
-  &kp EQUAL              &kp N1        &kp N2         &kp N3         &kp N4          &kp N5                                                                                                             &kp N6        &kp N7          &kp N8         &kp N9         &kp N0           &kp MINUS  
-  &kp TAB                &kp Q         &kp W          &lt NUM E      &lt MOUSE R     &kp T                                                                                                              &kp Y         &lt MOUSE_L U   &lt NUM I      &kp O          &kp P            &kp BSLH
-  &td_caps               &hml LALT A   &hml LCTRL S   &hml LSHFT D   &lt MAC_NAV F   &hml LGUI G                                                                                                        &hmr RGUI H   &lt MAC_NAV J   &hmr RSHFT K   &hmr RCTRL L   &hmr RALT SEMI   &kp SQT
-  &kp DEL                &kp Z         &kp X          &kp C          &lt WIN V       &kp B             &kp LSHFT          &kp LCTRL     &kp LGUI       &kp RGUI   &kp RCTRL     &kp RSHFT               &kp N         &kp M           &kp COMMA      &kp DOT        &kp FSLH         &none
+//    ┌────────────────────────┬─────────────┬─────────────┬─────────────┬──────────────┐                                                                                                                      ┌──────────────┬─────────────┬─────────────┬─────────────┬──────┐
+//    │           f1           │     f2      │     f3      │     f4      │      f5      │                                                                                                                      │      f6      │     f7      │     f8      │     f9      │ f10  │
+//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┐                                                                                          ┌─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼──────┤
+//    │           =            │      1      │      2      │      3      │      4       │      5      │                                                                                          │      6      │      7       │      8      │      9      │      0      │  -   │
+//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┤                                                                                          ├─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼──────┤
+//    │          tab           │      Q      │      W      │  lt NUM E   │  lt MOUSE R  │      T      │                                                                                          │      Y      │ lt MOUSE_L U │  lt NUM I   │      O      │      P      │  \   │
+//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┤                                                                                          ├─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼──────┤
+//    │        &td_caps        │ &hml lalt A │ &hml lctl S │ &hml lsft D │ lt MAC_NAV F │ &hml lgui G │                                                                                          │ &hmr rgui H │ lt MAC_NAV J │ &hmr rsft K │ &hmr rctl L │ &hmr ralt ; │  '   │
+//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┤   ┌─────────────────┬────────────┬──────┐   ┌──────┬────────────────┬────────────────┐   ├─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼──────┤
+//    │          del           │      Z      │      X      │      C      │   lt WIN V   │      B      │   │      lsft       │    lctl    │ lgui │   │ rgui │      rctl      │      rsft      │   │      N      │      M       │      ,      │      .      │      /      │      │
+//    ├────────────────────────┼─────────────┼─────────────┼─────────────┼──────────────┼─────────────┘   ├─────────────────┼────────────┼──────┤   ├──────┼────────────────┼────────────────┤   └─────────────┼──────────────┼─────────────┼─────────────┼─────────────┼──────┤
+//    │ &magic laltYER_Magic 0 │             │             │             │              │                 │ lt MAC_SYM bspc │ lt NUM esc │ del  │   │ ralt │ lt MAC_NAV ent │ lt MAC_SYM spc │                 │     left     │    down     │     up      │    rght     │ pscr │
+//    └────────────────────────┴─────────────┴─────────────┴─────────────┴──────────────┘                 └─────────────────┴────────────┴──────┘   └──────┴────────────────┴────────────────┘                 └──────────────┴─────────────┴─────────────┴─────────────┴──────┘
+  &kp F1                 &kp F2        &kp F3         &kp F4         &kp F5                                                                                                                                               &kp F6          &kp F7         &kp F8         &kp F9           &kp F10
+  &kp EQUAL              &kp N1        &kp N2         &kp N3         &kp N4          &kp N5                                                                                                                 &kp N6        &kp N7          &kp N8         &kp N9         &kp N0           &kp MINUS
+  &kp TAB                &kp Q         &kp W          &lt NUM E      &lt MOUSE R     &kp T                                                                                                                  &kp Y         &lt MOUSE_L U   &lt NUM I      &kp O          &kp P            &kp BSLH
+  &td_caps               &hml LALT A   &hml LCTRL S   &hml LSHFT D   &lt MAC_NAV F   &hml LGUI G                                                                                                            &hmr RGUI H   &lt MAC_NAV J   &hmr RSHFT K   &hmr RCTRL L   &hmr RALT SEMI   &kp SQT
+  &kp DEL                &kp Z         &kp X          &kp C          &lt WIN V       &kp B             &kp LSHFT          &kp LCTRL     &kp LGUI       &kp RGUI   &kp RCTRL         &kp RSHFT               &kp N         &kp M           &kp COMMA      &kp DOT        &kp FSLH         &none
   &magic LAYER_Magic 0   &none         &none          &none          &none                             &lt MAC_SYM BSPC   &lt NUM ESC   &kp DEL        &kp RALT   &lt MAC_NAV RET   &lt MAC_SYM SPACE                     &kp LEFT        &kp DOWN       &kp UP         &kp RIGHT        &kp PSCRN
             >;
         };
@@ -372,11 +373,11 @@
 //    ├──────┼─────────────┼─────────────┼─────────────┼──────┼─────────────┐                                                ┌─────────────┼─────┼─────────────┼─────────────┼─────────────┼─────┤
 //    │      │             │             │             │      │             │                                                │             │     │             │             │             │     │
 //    ├──────┼─────────────┼─────────────┼─────────────┼──────┼─────────────┤                                                ├─────────────┼─────┼─────────────┼─────────────┼─────────────┼─────┤
-//    │      │    iso#     │      !      │      `      │  %   │      ?      │                                                │      &      │  +  │      {      │      }      │      "      │     │
+//    │      │      #      │      !      │      `      │  %   │      ?      │                                                │      &      │  +  │      {      │      }      │      "      │     │
 //    ├──────┼─────────────┼─────────────┼─────────────┼──────┼─────────────┤                                                ├─────────────┼─────┼─────────────┼─────────────┼─────────────┼─────┤
 //    │      │ &hml lalt ^ │ &hml lctl = │ &hml lsft _ │  $   │ &hml lgui * │                                                │ &hmr rgui ~ │  -  │ &hmr rsft ( │ &hmr rctl ) │ &hmr ralt ' │     │
 //    ├──────┼─────────────┼─────────────┼─────────────┼──────┼─────────────┤   ┌─────┬──────┬─────┐   ┌─────┬─────┬─────┐   ├─────────────┼─────┼─────────────┼─────────────┼─────────────┼─────┤
-//    │      │      <      │      |      │      -      │  >   │             │   │     │ iso\ │     │   │     │     │     │   │      @      │  ;  │      [      │      ]      │    iso#     │     │
+//    │      │      <      │      |      │      -      │  >   │   lalt(3)   │   │     │ iso\ │     │   │     │     │     │   │      @      │ spc │      [      │      ]      │      ;      │     │
 //    ├──────┼─────────────┼─────────────┼─────────────┼──────┼─────────────┘   ├─────┼──────┼─────┤   ├─────┼─────┼─────┤   └─────────────┼─────┼─────────────┼─────────────┼─────────────┼─────┤
 //    │      │             │             │             │      │                 │  /  │  \   │     │   │     │ spc │  :  │                 │     │             │             │             │     │
 //    └──────┴─────────────┴─────────────┴─────────────┴──────┘                 └─────┴──────┴─────┘   └─────┴─────┴─────┘                 └─────┴─────────────┴─────────────┴─────────────┴─────┘
@@ -439,58 +440,97 @@
 
         layer_Magic {
             bindings = <
-//    ┌────────────┬─────────┬─────────┬─────────┬─────────┐                                                                                        ┌─────┬─────┬─────┬─────┬────────────┐
-//    │   bt_clr   │         │         │         │         │                                                                                        │     │     │     │     │ bt_clr_ALL │
-//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┐                                                                        ┌─────┼─────┼─────┼─────┼─────┼────────────┤
-//    │            │         │         │         │         │         │                                                                        │     │     │     │     │     │            │
-//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┤                                                                        ├─────┼─────┼─────┼─────┼─────┼────────────┤
-//    │            │ ug_ sp+ │ ug_ sa+ │ ug_ hu+ │ ug_ br+ │ ug_ tog │                                                                        │     │     │     │     │     │            │
-//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┤                                                                        ├─────┼─────┼─────┼─────┼─────┼────────────┤
-//    │    boot    │ ug_ sp- │ ug_ sa- │ ug_ hu- │ ug_ br- │ ug_ eff │                                                                        │     │     │     │     │     │    boot    │
-//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┤   ┌───────┬───────┬──────────┐   ┌─────┬──────────────┬────────────┐   ├─────┼─────┼─────┼─────┼─────┼────────────┤
-//    │ &sys_reset │         │         │         │         │         │   │ &bt_2 │ &bt_3 │          │   │     │ to MAC_QWERT │            │   │     │     │     │     │     │ &sys_reset │
-//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┘   ├───────┼───────┼──────────┤   ├─────┼──────────────┼────────────┤   └─────┼─────┼─────┼─────┼─────┼────────────┤
-//    │            │         │         │         │         │             │ &bt_0 │ &bt_1 │ out_ usb │   │     │   to QWERT   │ to GALLIUM │         │     │     │     │     │            │
-//    └────────────┴─────────┴─────────┴─────────┴─────────┘             └───────┴───────┴──────────┘   └─────┴──────────────┴────────────┘         └─────┴─────┴─────┴─────┴────────────┘
-  &bt BT_CLR    &none             &none             &none             &none                                                                                                                        &none   &none   &none   &none   &bt BT_CLR_ALL
-  &none         &none             &none             &none             &none             &none                                                                                              &none   &none   &none   &none   &none   &none
-  &none         &rgb_ug RGB_SPI   &rgb_ug RGB_SAI   &rgb_ug RGB_HUI   &rgb_ug RGB_BRI   &rgb_ug RGB_TOG                                                                                    &none   &none   &none   &none   &none   &none
-  &bootloader   &rgb_ug RGB_SPD   &rgb_ug RGB_SAD   &rgb_ug RGB_HUD   &rgb_ug RGB_BRD   &rgb_ug RGB_EFF                                                                                    &none   &none   &none   &none   &none   &bootloader
-  &sys_reset    &none             &none             &none             &none             &none                 &bt_2   &bt_3   &none              &none   &to MAC_QWERT   &none             &none   &none   &none   &none   &none   &sys_reset
-  &none         &none             &none             &none             &none                                   &bt_0   &bt_1   &out OUT_USB       &none   &none           &none                     &none   &none   &none   &none   &none
+//    ┌────────────┬─────────┬─────────┬─────────┬─────────┐                                                                                 ┌─────┬─────┬─────┬─────┬────────────┐
+//    │   bt_clr   │         │         │         │         │                                                                                 │     │     │     │     │ bt_clr_ALL │
+//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┐                                                                 ┌─────┼─────┼─────┼─────┼─────┼────────────┤
+//    │            │         │         │         │         │         │                                                                 │     │     │     │     │     │            │
+//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┤                                                                 ├─────┼─────┼─────┼─────┼─────┼────────────┤
+//    │            │ ug_ sp+ │ ug_ sa+ │ ug_ hu+ │ ug_ br+ │ ug_ tog │                                                                 │     │     │     │     │     │            │
+//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┤                                                                 ├─────┼─────┼─────┼─────┼─────┼────────────┤
+//    │    boot    │ ug_ sp- │ ug_ sa- │ ug_ hu- │ ug_ br- │ ug_ eff │                                                                 │     │     │     │     │     │    boot    │
+//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┤   ┌───────┬───────┬──────────┐   ┌─────┬──────────────┬─────┐   ├─────┼─────┼─────┼─────┼─────┼────────────┤
+//    │ &sys_reset │         │         │         │         │         │   │ &bt_2 │ &bt_3 │          │   │     │ to MAC_QWERT │     │   │     │     │     │     │     │ &sys_reset │
+//    ├────────────┼─────────┼─────────┼─────────┼─────────┼─────────┘   ├───────┼───────┼──────────┤   ├─────┼──────────────┼─────┤   └─────┼─────┼─────┼─────┼─────┼────────────┤
+//    │            │         │         │         │         │             │ &bt_0 │ &bt_1 │ out_ usb │   │     │              │     │         │     │     │     │     │            │
+//    └────────────┴─────────┴─────────┴─────────┴─────────┘             └───────┴───────┴──────────┘   └─────┴──────────────┴─────┘         └─────┴─────┴─────┴─────┴────────────┘
+  &bt BT_CLR    &none             &none             &none             &none                                                                                                                  &none   &none   &none   &none   &bt BT_CLR_ALL
+  &none         &none             &none             &none             &none             &none                                                                                        &none   &none   &none   &none   &none   &none
+  &none         &rgb_ug RGB_SPI   &rgb_ug RGB_SAI   &rgb_ug RGB_HUI   &rgb_ug RGB_BRI   &rgb_ug RGB_TOG                                                                              &none   &none   &none   &none   &none   &none
+  &bootloader   &rgb_ug RGB_SPD   &rgb_ug RGB_SAD   &rgb_ug RGB_HUD   &rgb_ug RGB_BRD   &rgb_ug RGB_EFF                                                                              &none   &none   &none   &none   &none   &bootloader
+  &sys_reset    &none             &none             &none             &none             &none                 &bt_2   &bt_3   &none              &none   &to MAC_QWERT   &none       &none   &none   &none   &none   &none   &sys_reset
+  &none         &none             &none             &none             &none                                   &bt_0   &bt_1   &out OUT_USB       &none   &none           &none               &none   &none   &none   &none   &none
             >;
         };
 
         layer_Win {
             bindings = <
-  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &kp LC(LA(LS(LEFT)))  &kp LC(LA(KP_N7))  &kp LC(LA(KP_N8))  &kp LC(LA(KP_N9))  &kp LC(LA(LS(RIGHT)))  &none
-  &none  &kp LALT  &kp LCTRL  &kp LSHFT  &none  &kp LGUI  &hmr RGUI LC(LA(LEFT))  &kp LC(LA(KP_N4))  &kp LC(LA(KP_N5))  &kp LC(LA(KP_N6))  &hmr RALT LC(LA(RIGHT))  &none
-  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &kp LC(LA(KP_N0))  &kp LC(LA(KP_N1))  &kp LC(LA(KP_N2))  &kp LC(LA(KP_N3))  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &trans  &none  &kp LC(LA(KP_MINUS))  &none  &none  &none  &none  &none
+//    ┌─────┬──────┬──────┬──────┬─────┐                                                                                                ┌───────────────┬───────────────┬───────────────┬────────────────────────────┬─────┐
+//    │     │      │      │      │     │                                                                                                │               │               │               │                            │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┐                                                            ┌────────────────────────────┼───────────────┼───────────────┼───────────────┼────────────────────────────┼─────┤
+//    │     │      │      │      │     │      │                                                            │                            │               │               │               │                            │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┤                                                            ├────────────────────────────┼───────────────┼───────────────┼───────────────┼────────────────────────────┼─────┤
+//    │     │      │      │      │     │      │                                                            │   lctl(lalt(lsft(left)))   │ lctl(lalt(7)) │ lctl(lalt(8)) │ lctl(lalt(9)) │   lctl(lalt(lsft(rght)))   │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┤                                                            ├────────────────────────────┼───────────────┼───────────────┼───────────────┼────────────────────────────┼─────┤
+//    │     │ lalt │ lctl │ lsft │     │ lgui │                                                            │ &hmr rgui lctl(lalt(left)) │ lctl(lalt(4)) │ lctl(lalt(5)) │ lctl(lalt(6)) │ &hmr ralt lctl(lalt(rght)) │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┤   ┌─────┬─────┬─────┐   ┌─────┬─────┬──────────────────┐   ├────────────────────────────┼───────────────┼───────────────┼───────────────┼────────────────────────────┼─────┤
+//    │     │      │      │      │     │      │   │     │     │     │   │     │     │                  │   │       lctl(lalt(0))        │ lctl(lalt(1)) │ lctl(lalt(2)) │ lctl(lalt(3)) │                            │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┘   ├─────┼─────┼─────┤   ├─────┼─────┼──────────────────┤   └────────────────────────────┼───────────────┼───────────────┼───────────────┼────────────────────────────┼─────┤
+//    │     │      │      │      │     │          │     │     │     │   │     │     │ lctl(lalt(kp_-)) │                                │               │               │               │                            │     │
+//    └─────┴──────┴──────┴──────┴─────┘          └─────┴─────┴─────┘   └─────┴─────┴──────────────────┘                                └───────────────┴───────────────┴───────────────┴────────────────────────────┴─────┘
+  &none   &none      &none       &none       &none                                                                                                                       &none               &none               &none               &none                     &none
+  &none   &none      &none       &none       &none   &none                                                                                      &none                    &none               &none               &none               &none                     &none
+  &none   &none      &none       &none       &none   &none                                                                                      &kp LC(LA(LS(LEFT)))     &kp LC(LA(KP_N7))   &kp LC(LA(KP_N8))   &kp LC(LA(KP_N9))   &kp LC(LA(LS(RIGHT)))     &none
+  &none   &kp LALT   &kp LCTRL   &kp LSHFT   &none   &kp LGUI                                                                                   &hmr RGUI LC(LA(LEFT))   &kp LC(LA(KP_N4))   &kp LC(LA(KP_N5))   &kp LC(LA(KP_N6))   &hmr RALT LC(LA(RIGHT))   &none
+  &none   &none      &none       &none       &none   &none          &trans   &trans   &trans       &trans   &trans   &trans                     &kp LC(LA(KP_N0))        &kp LC(LA(KP_N1))   &kp LC(LA(KP_N2))   &kp LC(LA(KP_N3))   &none                     &none
+  &none   &none      &none       &none       &none                  &none    &none    &none        &trans   &none    &kp LC(LA(KP_MINUS))                                &none               &none               &none               &none                     &none
             >;
         };
 
         layer_Mouse {
             bindings = <
-  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &mmv MOVE_UP  &none  &none  &none
-  &none  &kp LALT  &kp LCTRL  &kp LSHFT  &none  &kp LGUI  &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none  &none
-  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &trans  &none  &mkp LCLK  &none  &none  &none  &none  &none
+//    ┌─────┬──────┬──────┬──────┬─────┐                                                             ┌────────────────┬────────────────┬────────────────┬─────┬─────┐
+//    │     │      │      │      │     │                                                             │                │                │                │     │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┐                                                ┌─────┼────────────────┼────────────────┼────────────────┼─────┼─────┤
+//    │     │      │      │      │     │      │                                                │     │                │                │                │     │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┤                                                ├─────┼────────────────┼────────────────┼────────────────┼─────┼─────┤
+//    │     │      │      │      │     │      │                                                │     │                │  &mmv MOVE_up  │                │     │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┤                                                ├─────┼────────────────┼────────────────┼────────────────┼─────┼─────┤
+//    │     │ lalt │ lctl │ lsft │     │ lgui │                                                │     │ &mmv MOVE_left │ &mmv MOVE_down │ &mmv MOVE_rght │     │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┤   ┌─────┬─────┬─────┐   ┌─────┬─────┬──────┐   ├─────┼────────────────┼────────────────┼────────────────┼─────┼─────┤
+//    │     │      │      │      │     │      │   │     │     │     │   │     │     │      │   │     │                │                │                │     │     │
+//    ├─────┼──────┼──────┼──────┼─────┼──────┘   ├─────┼─────┼─────┤   ├─────┼─────┼──────┤   └─────┼────────────────┼────────────────┼────────────────┼─────┼─────┤
+//    │     │      │      │      │     │          │     │     │     │   │     │     │ lclk │         │                │                │                │     │     │
+//    └─────┴──────┴──────┴──────┴─────┘          └─────┴─────┴─────┘   └─────┴─────┴──────┘         └────────────────┴────────────────┴────────────────┴─────┴─────┘
+  &none   &none      &none       &none       &none                                                                                           &none            &none            &none             &none   &none
+  &none   &none      &none       &none       &none   &none                                                                           &none   &none            &none            &none             &none   &none
+  &none   &none      &none       &none       &none   &none                                                                           &none   &none            &mmv MOVE_UP     &none             &none   &none
+  &none   &kp LALT   &kp LCTRL   &kp LSHFT   &none   &kp LGUI                                                                        &none   &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT   &none   &none
+  &none   &none      &none       &none       &none   &none          &trans   &trans   &trans       &trans   &trans   &trans          &none   &none            &none            &none             &none   &none
+  &none   &none      &none       &none       &none                  &none    &none    &none        &trans   &none    &mkp LCLK               &none            &none            &none             &none   &none
             >;
         };
 
         layer_Mouse_L {
             bindings = <
-  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &mmv MOVE_UP  &none  &none  &none  &none  &none  &none  &none  &none
-  &none  &none  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none  &kp RGUI  &none  &kp RSHFT  &kp RCTRL  &kp RALT  &none
-  &none  &none  &none  &none  &none  &none  &trans  &trans  &trans  &trans  &trans  &trans  &none  &none  &none  &none  &none  &none
-  &none  &none  &none  &none  &none  &none  &none  &none  &trans  &none  &mkp LCLK  &none  &none  &none  &none  &none
+//    ┌─────┬─────┬────────────────┬────────────────┬────────────────┐                                                             ┌─────┬──────┬──────┬──────┬─────┐
+//    │     │     │                │                │                │                                                             │     │      │      │      │     │
+//    ├─────┼─────┼────────────────┼────────────────┼────────────────┼─────┐                                                ┌──────┼─────┼──────┼──────┼──────┼─────┤
+//    │     │     │                │                │                │     │                                                │      │     │      │      │      │     │
+//    ├─────┼─────┼────────────────┼────────────────┼────────────────┼─────┤                                                ├──────┼─────┼──────┼──────┼──────┼─────┤
+//    │     │     │                │  &mmv MOVE_up  │                │     │                                                │      │     │      │      │      │     │
+//    ├─────┼─────┼────────────────┼────────────────┼────────────────┼─────┤                                                ├──────┼─────┼──────┼──────┼──────┼─────┤
+//    │     │     │ &mmv MOVE_left │ &mmv MOVE_down │ &mmv MOVE_rght │     │                                                │ rgui │     │ rsft │ rctl │ ralt │     │
+//    ├─────┼─────┼────────────────┼────────────────┼────────────────┼─────┤   ┌─────┬─────┬─────┐   ┌─────┬─────┬──────┐   ├──────┼─────┼──────┼──────┼──────┼─────┤
+//    │     │     │                │                │                │     │   │     │     │     │   │     │     │      │   │      │     │      │      │      │     │
+//    ├─────┼─────┼────────────────┼────────────────┼────────────────┼─────┘   ├─────┼─────┼─────┤   ├─────┼─────┼──────┤   └──────┼─────┼──────┼──────┼──────┼─────┤
+//    │     │     │                │                │                │         │     │     │     │   │     │     │ lclk │          │     │      │      │      │     │
+//    └─────┴─────┴────────────────┴────────────────┴────────────────┘         └─────┴─────┴─────┘   └─────┴─────┴──────┘          └─────┴──────┴──────┴──────┴─────┘
+  &none   &none   &none            &none            &none                                                                                                     &none   &none       &none       &none      &none
+  &none   &none   &none            &none            &none             &none                                                                        &none      &none   &none       &none       &none      &none
+  &none   &none   &none            &mmv MOVE_UP     &none             &none                                                                        &none      &none   &none       &none       &none      &none
+  &none   &none   &mmv MOVE_LEFT   &mmv MOVE_DOWN   &mmv MOVE_RIGHT   &none                                                                        &kp RGUI   &none   &kp RSHFT   &kp RCTRL   &kp RALT   &none
+  &none   &none   &none            &none            &none             &none       &trans   &trans   &trans       &trans   &trans   &trans          &none      &none   &none       &none       &none      &none
+  &none   &none   &none            &none            &none                         &none    &none    &none        &trans   &none    &mkp LCLK                  &none   &none       &none       &none      &none
             >;
         };
     };
